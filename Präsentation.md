@@ -1,0 +1,12 @@
+Roadmap
+ - welches Thema
+ - warum
+ - was ist Hash Join
+  - wieso nur equals als primary
+ - was ist Multi Predicate Join
+ - Entwicklungsprozess beschreiben
+   - zahlen für einzelne versuche
+   - Herangehensweise beschreiben
+ - vergleichbare Geschwindigkeit + mehr features
+   - bessere Performance in Exist Queries durch Anti und Semi join mit mehreren Prädikaten
+ - future Work
