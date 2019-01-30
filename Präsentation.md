@@ -7,6 +7,7 @@ Roadmap
  - Entwicklungsprozess beschreiben
    - zahlen für einzelne versuche
    - Herangehensweise beschreiben
+   - Performance Möglichkeiten vergleichen
  - vergleichbare Geschwindigkeit + mehr features
    - bessere Performance in Exist Queries durch Anti und Semi join mit mehreren Prädikaten
  - future Work
