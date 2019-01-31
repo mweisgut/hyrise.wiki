@@ -1,13 +1,13 @@
 ### Benchmark Results
 Scale factor describes the number of rows of the fact table (the table that is hashed).
 
-Run on (32 X 2500 MHz CPU s)
-CPU Caches:
-  L1 Data 32K (x32)
-  L1 Instruction 32K (x32)
-  L2 Unified 256K (x32)
-  L3 Unified 25600K (x32)
-
+Run on (32 X 2500 MHz CPU s)  
+CPU Caches:  
+  L1 Data 32K (x32)  
+  L1 Instruction 32K (x32)  
+  L2 Unified 256K (x32)  
+  L3 Unified 25600K (x32)  
+  
 #### Managed Accessors
 - setup:
   - scale factor: 10 000
