@@ -4,7 +4,45 @@ Scale factor describes the number of rows of the fact table (the table that is h
 - setup:
   - scale factor: 10 000
   - predicates = {equals, equals}
-  - commit: [92ee250467f9688a5c1c43ce972c389c9d90cccf](https://github.com/mweisgut/hyrise/commit/92ee250467f9688a5c1c43ce972c389c9d90cccf) 
+  - commit: [92ee250467f9688a5c1c43ce972c389c9d90cccf](https://github.com/mweisgut/hyrise/commit/92ee250467f9688a5c1c43ce972c389c9d90cccf)
+
+----------------------------------------------------------------------------------------------------------------------------------------
+Benchmark                                                                                                 Time           CPU Iterations
+----------------------------------------------------------------------------------------------------------------------------------------
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To5_with_scan_using_value_segments              3378412 ns    3378385 ns        173
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To2Point5_with_scan_using_value_segments        5996334 ns    5994931 ns        121
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To10_with_scan_using_value_segments             8204518 ns    8203563 ns         86
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To5_with_scan_using_value_segments             11413487 ns   11413144 ns         63
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To100_with_scan_using_value_segments           87412387 ns   87408920 ns          8
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To50_with_scan_using_value_segments           117193262 ns  117164077 ns          6
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_5To20_with_scan_using_value_segments           302218080 ns  302216880 ns          2
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_10To10_with_scan_using_value_segments          526444197 ns  526315024 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To5_using_value_segments                        2853452 ns    2853395 ns        252
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To2Point5_using_value_segments                  3895244 ns    3895167 ns        183
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To10_using_value_segments                       5001512 ns    5001385 ns        137
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To5_using_value_segments                        7080442 ns    7080245 ns         99
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To100_using_value_segments                     48565779 ns   48555994 ns         14
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To50_using_value_segments                      66916227 ns   66914179 ns         10
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_5To20_using_value_segments                     143123055 ns  143120519 ns          5
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_10To10_using_value_segments                    242798011 ns  242742311 ns          3
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To5_with_scan_using_reference_segments          3836675 ns    3836643 ns        181
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To2Point5_with_scan_using_reference_segments    5765210 ns    5765102 ns        121
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To10_with_scan_using_reference_segments         6918175 ns    6918025 ns        101
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To5_with_scan_using_reference_segments         10691896 ns   10689699 ns         66
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To100_with_scan_using_reference_segments       72931123 ns   72930780 ns         10
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To50_with_scan_using_reference_segments       109281977 ns  109278119 ns          6
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_5To20_with_scan_using_reference_segments       306883693 ns  306874502 ns          2
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_10To10_with_scan_using_reference_segments      609324932 ns  609322062 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To5_using_reference_segments                    4670415 ns    4670218 ns        148
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To2Point5_using_reference_segments              7269461 ns    7269322 ns         97
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To10_using_reference_segments                   8725324 ns    8725261 ns         80
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To5_using_reference_segments                   13865321 ns   13863462 ns         51
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To100_using_reference_segments                 89848638 ns   89847103 ns          8
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To50_using_reference_segments                 138102245 ns  138099026 ns          5
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_5To20_using_reference_segments                 293626547 ns  293617874 ns          2
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_10To10_using_reference_segments                542314291 ns  542311579 ns          1
+
+
 - setup:
   - scale factor: 100 000
   - predicates = {equals, equals}
