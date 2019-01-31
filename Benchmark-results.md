@@ -6,7 +6,7 @@ Scale factor describes the number of rows of the fact table (the table that is h
   - predicates = {equals, equals}
   - commit: [92ee250467f9688a5c1c43ce972c389c9d90cccf](https://github.com/mweisgut/hyrise/commit/92ee250467f9688a5c1c43ce972c389c9d90cccf)
 
-
+```
 Benchmark                                                                                                 Time           CPU Iterations
 1To5_with_scan_using_value_segments              3378412 ns    3378385 ns        173
 2To2Point5_with_scan_using_value_segments        5996334 ns    5994931 ns        121
@@ -40,7 +40,7 @@ Benchmark                                                                       
 2To50_using_reference_segments                 138102245 ns  138099026 ns          5
 5To20_using_reference_segments                 293626547 ns  293617874 ns          2
 10To10_using_reference_segments                542314291 ns  542311579 ns          1
-
+```
 
 - setup:
   - scale factor: 100 000
