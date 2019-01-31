@@ -220,7 +220,25 @@ MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_10To10_using_reference_segmen
   - predicates = {equals}
   - commit: [8a39ea83891e7c5cd61f2bce69cc71c729d54378](https://github.com/mweisgut/hyrise/commit/8a39ea83891e7c5cd61f2bce69cc71c729d54378)
 ```
-
+----------------------------------------------------------------------------------------------------------------------------------------
+Benchmark                                                                                                 Time           CPU Iterations
+----------------------------------------------------------------------------------------------------------------------------------------
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To5_with_scan_using_value_segments            477661729 ns  477079375 ns          2
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To2Point5_with_scan_using_value_segments      584642172 ns  584637843 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To10_with_scan_using_value_segments           741588116 ns  741560354 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To5_with_scan_using_value_segments            926069498 ns  926024524 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To100_with_scan_using_value_segments         5351254940 ns 5349979126 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To50_with_scan_using_value_segments          7476285696 ns 7474981458 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_5To20_with_scan_using_value_segments          15149357080 ns 15146893970 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_10To10_with_scan_using_value_segments         28609567642 ns 28595509303 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To5_with_scan_using_reference_segments        600015640 ns  600012564 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To2Point5_with_scan_using_reference_segments  676620007 ns  676596059 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To10_with_scan_using_reference_segments       922652483 ns  922624256 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To5_with_scan_using_reference_segments       1132518768 ns 1132486092 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To100_with_scan_using_reference_segments     6462950945 ns 6462768843 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To50_with_scan_using_reference_segments      9114163160 ns 9113829286 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_5To20_with_scan_using_reference_segments      19669590950 ns 19665353508 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_10To10_with_scan_using_reference_segments     57796205759 ns 57792484713 ns          1
 ```
 ##### additional setups, less priority since the generated tables are based on equals predicate. 
 
@@ -317,7 +335,25 @@ MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_10To10_with_scan_using_refere
   - predicates = {equals, equals}
   - commit: [5b74347efd8cdd17b18b7af86feb00721dce806c](https://github.com/mweisgut/hyrise/commit/5b74347efd8cdd17b18b7af86feb00721dce806c)
 ```
-
+----------------------------------------------------------------------------------------------------------------------------------------
+Benchmark                                                                                                 Time           CPU Iterations
+----------------------------------------------------------------------------------------------------------------------------------------
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To5_with_scan_using_value_segments            841163635 ns  841158640 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To2Point5_with_scan_using_value_segments      997012854 ns  996997158 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To10_with_scan_using_value_segments          1368184328 ns 1368166788 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To5_with_scan_using_value_segments           1722885370 ns 1722834199 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To100_with_scan_using_value_segments         10586908579 ns 10586638683 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To50_with_scan_using_value_segments          14135154247 ns 14133882774 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_5To20_with_scan_using_value_segments          27720059395 ns 27715598334 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_10To10_with_scan_using_value_segments         55619521379 ns 55617122998 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To5_with_scan_using_reference_segments       1192554951 ns 1192514012 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To2Point5_with_scan_using_reference_segments 1391031027 ns 1390700410 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To10_with_scan_using_reference_segments      1958028316 ns 1957918203 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To5_with_scan_using_reference_segments       2185306549 ns 2185216895 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To100_with_scan_using_reference_segments     12010376453 ns 12009401289 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To50_with_scan_using_reference_segments      13929145098 ns 13928647446 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_5To20_with_scan_using_reference_segments      31442385197 ns 31440342672 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_10To10_with_scan_using_reference_segments     77406886816 ns 77401150435 ns          1
 ```
 - setup:
   - scale factor: 10 000
