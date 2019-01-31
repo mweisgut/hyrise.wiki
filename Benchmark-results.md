@@ -66,6 +66,33 @@ Scale factor describes the number of rows of the fact table (the table that is h
   - commit: [872930b9f1b768c678dffdccaef3269635c3f873](https://github.com/mweisgut/hyrise/commit/872930b9f1b768c678dffdccaef3269635c3f873)
 
 #### Old Hyrise Multi Predicate Join Processing
+- setup:
+  - scale factor: 10 000
+  - predicates = {equals, equals}
+  - commit: [c5f0655f5c5aad3e1b39aaf3b1c5282a03536f69](https://github.com/mweisgut/hyrise/commit/c5f0655f5c5aad3e1b39aaf3b1c5282a03536f69)
+- setup:
+  - scale factor: 100 000
+  - predicates = {equals, equals}
+  - commit: [6555551673725201dec81a0083b19a1de4ca6e20](https://github.com/mweisgut/hyrise/commit/6555551673725201dec81a0083b19a1de4ca6e20)
+- setup:
+  - scale factor: 1 000 000
+  - predicates = {equals, equals}
+  - commit: [5b74347efd8cdd17b18b7af86feb00721dce806c](https://github.com/mweisgut/hyrise/commit/5b74347efd8cdd17b18b7af86feb00721dce806c)
+- setup:
+  - scale factor: 10 000
+  - predicates = {equals}
+  - commit: [8e781c8bbf9a61c3c5774d72ba8b8541c831565b](https://github.com/mweisgut/hyrise/commit/8e781c8bbf9a61c3c5774d72ba8b8541c831565b)
+- setup:
+  - scale factor: 100 000
+  - predicates = {equals}
+  - commit: [58b5d4d7ba4a53963878c4630db1ac4e1ea03434](https://github.com/mweisgut/hyrise/commit/58b5d4d7ba4a53963878c4630db1ac4e1ea03434)
+- setup:
+  - scale factor: 1 000 000
+  - predicates = {equals}
+  - commit: [60838da120e0470d82fcadc2d8351b26970c4809](https://github.com/mweisgut/hyrise/commit/60838da120e0470d82fcadc2d8351b26970c4809)
+
+##### additional setups, less priority since the generated tables are based on equals predicate. 
+
 This processing strategy is a composition of a single hash join followed by table scans.
 - setup:
   - scale factor: 10 000
