@@ -26,7 +26,7 @@ Scale factor describes the number of rows of the fact table (the table that is h
   - predicates = {equals}
   - commit: [8a39ea83891e7c5cd61f2bce69cc71c729d54378](https://github.com/mweisgut/hyrise/commit/8a39ea83891e7c5cd61f2bce69cc71c729d54378)
 
-### additional setups, less priority since the generated tables are based on equals predicate. 
+##### additional setups, less priority since the generated tables are based on equals predicate. 
 
 - setup:
   - scale factor: 10 000
