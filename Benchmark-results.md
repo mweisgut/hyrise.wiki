@@ -1,4 +1,78 @@
 ### Benchmark Results
 Scale factor describes the number of rows of the fact table (the table that is hashed).
 #### Managed Accessors
-- [setup 1](5c797c9978bb3cb8b3f05241bf431f24c055d97a): 
+- setup 1:
+  - scale factor: 10 000
+  - predicates = {equals, greater than}
+  - commit: [5c797c9978bb3cb8b3f05241bf431f24c055d97a](https://github.com/mweisgut/hyrise/commit/5c797c9978bb3cb8b3f05241bf431f24c055d97a)
+- setup 2:
+  - scale factor: 100 000
+  - predicates = {equals, greater than}
+  - commit: [05f95b9d037b123220a1c7f9507f9d08c3b44986](https://github.com/mweisgut/hyrise/commit/05f95b9d037b123220a1c7f9507f9d08c3b44986)
+- setup 3:
+  - scale factor: 1 000 000
+  - predicates = {equals, greater than}
+  - commit: [1c8f7a3ac07901df6434bd60a51c64d7e1fe72a7](https://github.com/mweisgut/hyrise/commit/1c8f7a3ac07901df6434bd60a51c64d7e1fe72a7)
+- setup 4:
+  - scale factor: 10 000
+  - predicates = {equals}
+  - commit: [58a693593ed5f20a9a3ef50d57332ecb58cb0d6a](https://github.com/mweisgut/hyrise/commit/58a693593ed5f20a9a3ef50d57332ecb58cb0d6a)
+- setup 5:
+  - scale factor: 100 000
+  - predicates = {equals}
+  - commit: [af4100e4cb72c5ba6f6b62962ab0ef8916a5a94e](https://github.com/mweisgut/hyrise/commit/af4100e4cb72c5ba6f6b62962ab0ef8916a5a94e)
+- setup 6:
+  - scale factor: 1 000 000
+  - predicates = {equals}
+  - commit: [4a19517bd223e6546d5810f9b37f27a2929c6db0](https://github.com/mweisgut/hyrise/commit/4a19517bd223e6546d5810f9b37f27a2929c6db0)
+- setup 7:
+  - scale factor: 10 000
+  - predicates = {}
+  - commit: [c1e172ef93fcc90ae94dfe0cb60d27e6e683ac47](https://github.com/mweisgut/hyrise/commit/c1e172ef93fcc90ae94dfe0cb60d27e6e683ac47)
+- setup 8:
+  - scale factor: 100 000
+  - predicates = {}
+  - commit: [6ee7a9c56cadc9ba8af39bd67d3d5ffad5d4075a](https://github.com/mweisgut/hyrise/commit/6ee7a9c56cadc9ba8af39bd67d3d5ffad5d4075a)
+- setup 9:
+  - scale factor: 1 000 000
+  - predicates = {}
+  - commit: [872930b9f1b768c678dffdccaef3269635c3f873](https://github.com/mweisgut/hyrise/commit/872930b9f1b768c678dffdccaef3269635c3f873)
+
+#### Old Hyrise Multi Predicate Join Processing
+This processing strategy is a composition of a single hash join followed by table scans.
+- setup 1:
+  - scale factor: 10 000
+  - predicates = {equals, greater than}
+  - commit: [6638f581cb7931cabde52a58bdd4d80be44f91c8](https://github.com/mweisgut/hyrise/commit/6638f581cb7931cabde52a58bdd4d80be44f91c8)
+- setup 2:
+  - scale factor: 100 000
+  - predicates = {equals, greater than}
+  - commit: [c5cc5b157993ac309f42a35be7c24654b3debdb8](https://github.com/mweisgut/hyrise/commit/c5cc5b157993ac309f42a35be7c24654b3debdb8)
+- setup 3:
+  - scale factor: 1 000 000
+  - predicates = {equals, greater than}
+  - commit: [b06c22129f28a42bdf36905fabac917e695a9d07](https://github.com/mweisgut/hyrise/commit/b06c22129f28a42bdf36905fabac917e695a9d07)
+- setup 4:
+  - scale factor: 10 000
+  - predicates = {equals}
+  - commit: [5fc31d1dd628ee0bb376a6ff1f0d59ef7676cd54](https://github.com/mweisgut/hyrise/commit/5fc31d1dd628ee0bb376a6ff1f0d59ef7676cd54)
+- setup 5:
+  - scale factor: 100 000
+  - predicates = {equals}
+  - commit: [3f253f0162cdd68f5a5e3426adeb88b0b2869487](https://github.com/mweisgut/hyrise/commit/3f253f0162cdd68f5a5e3426adeb88b0b2869487)
+- setup 6:
+  - scale factor: 1 000 000
+  - predicates = {equals}
+  - commit: [84f66c3c78fcdc2983028b1b2f82712bb18419a2](https://github.com/mweisgut/hyrise/commit/84f66c3c78fcdc2983028b1b2f82712bb18419a2)
+- setup 7:
+  - scale factor: 10 000
+  - predicates = {}
+  - commit: [8ba96db7fae03ca24df451da3b60dc16f6863c8f](https://github.com/mweisgut/hyrise/commit/8ba96db7fae03ca24df451da3b60dc16f6863c8f)
+- setup 8:
+  - scale factor: 100 000
+  - predicates = {}
+  - commit: [2dbbf74864520aa660b85d24c701c74756261276](https://github.com/mweisgut/hyrise/commit/2dbbf74864520aa660b85d24c701c74756261276)
+- setup 9:
+  - scale factor: 1 000 000
+  - predicates = {}
+  - commit: [eae6ba4dfb5ee8dbe096a0100d824660526c4837](https://github.com/mweisgut/hyrise/commit/eae6ba4dfb5ee8dbe096a0100d824660526c4837)
