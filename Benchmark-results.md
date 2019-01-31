@@ -223,22 +223,38 @@ MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_10To10_using_reference_segmen
 ----------------------------------------------------------------------------------------------------------------------------------------
 Benchmark                                                                                                 Time           CPU Iterations
 ----------------------------------------------------------------------------------------------------------------------------------------
-MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To5_with_scan_using_value_segments            477661729 ns  477079375 ns          2
-MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To2Point5_with_scan_using_value_segments      584642172 ns  584637843 ns          1
-MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To10_with_scan_using_value_segments           741588116 ns  741560354 ns          1
-MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To5_with_scan_using_value_segments            926069498 ns  926024524 ns          1
-MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To100_with_scan_using_value_segments         5351254940 ns 5349979126 ns          1
-MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To50_with_scan_using_value_segments          7476285696 ns 7474981458 ns          1
-MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_5To20_with_scan_using_value_segments          15149357080 ns 15146893970 ns          1
-MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_10To10_with_scan_using_value_segments         28609567642 ns 28595509303 ns          1
-MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To5_with_scan_using_reference_segments        600015640 ns  600012564 ns          1
-MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To2Point5_with_scan_using_reference_segments  676620007 ns  676596059 ns          1
-MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To10_with_scan_using_reference_segments       922652483 ns  922624256 ns          1
-MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To5_with_scan_using_reference_segments       1132518768 ns 1132486092 ns          1
-MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To100_with_scan_using_reference_segments     6462950945 ns 6462768843 ns          1
-MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To50_with_scan_using_reference_segments      9114163160 ns 9113829286 ns          1
-MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_5To20_with_scan_using_reference_segments      19669590950 ns 19665353508 ns          1
-MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_10To10_with_scan_using_reference_segments     57796205759 ns 57792484713 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To5_with_scan_using_value_segments            490707994 ns  490699380 ns          2
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To2Point5_with_scan_using_value_segments      582588196 ns  582569655 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To10_with_scan_using_value_segments           760746479 ns  760742154 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To5_with_scan_using_value_segments            942904949 ns  942869278 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To100_with_scan_using_value_segments         5527199984 ns 5527149596 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To50_with_scan_using_value_segments          7549682856 ns 7549600534 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_5To20_with_scan_using_value_segments          15540794373 ns 15540629829 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_10To10_with_scan_using_value_segments         29306645155 ns 29305211915 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To5_using_value_segments                      438424349 ns  438402834 ns          2
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To2Point5_using_value_segments                551262856 ns  551259367 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To10_using_value_segments                     728169680 ns  728151615 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To5_using_value_segments                      940403700 ns  940386990 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To100_using_value_segments                   5455840588 ns 5455792003 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To50_using_value_segments                    7483458519 ns 7483376188 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_5To20_using_value_segments                    15558395624 ns 15558003832 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_10To10_using_value_segments                   29817637682 ns 29816421618 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To5_with_scan_using_reference_segments        626507282 ns  626503721 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To2Point5_with_scan_using_reference_segments  684930086 ns  684925858 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To10_with_scan_using_reference_segments       934452295 ns  934431762 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To5_with_scan_using_reference_segments       1161813259 ns 1161796871 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To100_with_scan_using_reference_segments     8792266369 ns 8791895971 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To50_with_scan_using_reference_segments      11694532871 ns 11693031538 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_5To20_with_scan_using_reference_segments      21379853964 ns 21378860905 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_10To10_with_scan_using_reference_segments     54990640163 ns 54988778869 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To5_using_reference_segments                  575840473 ns  575822618 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To2Point5_using_reference_segments            634606838 ns  634575120 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To10_using_reference_segments                 848755598 ns  848750271 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To5_using_reference_segments                 1009042978 ns 1009022756 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To100_using_reference_segments               6531642199 ns 6531555843 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To50_using_reference_segments                9396522999 ns 9395784779 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_5To20_using_reference_segments                20051174164 ns 20050448420 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_10To10_using_reference_segments               59588664532 ns 59586133640 ns          1
 ```
 ##### additional setups, less priority since the generated tables are based on equals predicate. 
 
