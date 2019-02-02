@@ -480,6 +480,28 @@ MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To50_with_scan_using_referen
 MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_5To20_with_scan_using_reference_segments       213538329 ns  213517609 ns          3
 MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_10To10_with_scan_using_reference_segments      431738138 ns  431707902 ns          2
 ```
+- setup: 2.2.19, 21:17
+  - scale factor: 100 000
+  - predicates = {equals}
+  - commit: [58b5d4d7ba4a53963878c4630db1ac4e1ea03434](https://github.com/mweisgut/hyrise/commit/58b5d4d7ba4a53963878c4630db1ac4e1ea03434)
+```
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To5_with_scan_using_value_segments             28443203 ns   28442831 ns         25
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To2Point5_with_scan_using_value_segments       24825635 ns   24824652 ns         23
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To10_with_scan_using_value_segments            42030990 ns   42031069 ns         16
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To5_with_scan_using_value_segments             58745066 ns   58744185 ns         12
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To100_with_scan_using_value_segments          427688837 ns  427685606 ns          2
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To50_with_scan_using_value_segments           584104061 ns  584105873 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_5To20_with_scan_using_value_segments          1127283573 ns 1127276061 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_10To10_with_scan_using_value_segments         2147531748 ns 2147508697 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To5_with_scan_using_reference_segments         29885354 ns   29884980 ns         23
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To2Point5_with_scan_using_reference_segments   37882479 ns   37882034 ns         19
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To10_with_scan_using_reference_segments        59120615 ns   59118924 ns         12
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To5_with_scan_using_reference_segments         71015692 ns   71015781 ns         10
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To100_with_scan_using_reference_segments      539923429 ns  539915853 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To50_with_scan_using_reference_segments       722984314 ns  722985915 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_5To20_with_scan_using_reference_segments      1620638609 ns 1620620996 ns          1
+MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_10To10_with_scan_using_reference_segments     3377990484 ns 3377968473 ns          1
+```
 - setup:
   - scale factor: 100 000
   - predicates = {equals}
@@ -582,44 +604,26 @@ This processing strategy is a composition of a single hash join followed by tabl
   - scale factor: 10 000
   - predicates = {equals, greater than}
   - commit: [6638f581cb7931cabde52a58bdd4d80be44f91c8](https://github.com/mweisgut/hyrise/commit/6638f581cb7931cabde52a58bdd4d80be44f91c8)
-```
-
-```
 - setup:
   - scale factor: 100 000
   - predicates = {equals, greater than}
   - commit: [c5cc5b157993ac309f42a35be7c24654b3debdb8](https://github.com/mweisgut/hyrise/commit/c5cc5b157993ac309f42a35be7c24654b3debdb8)
-```
-
-```
 - setup:
   - scale factor: 1 000 000
   - predicates = {equals, greater than}
   - commit: [b06c22129f28a42bdf36905fabac917e695a9d07](https://github.com/mweisgut/hyrise/commit/b06c22129f28a42bdf36905fabac917e695a9d07)
-```
-
-```
 - setup:
   - scale factor: 10 000
   - predicates = {equals}
   - commit: [5fc31d1dd628ee0bb376a6ff1f0d59ef7676cd54](https://github.com/mweisgut/hyrise/commit/5fc31d1dd628ee0bb376a6ff1f0d59ef7676cd54)
-```
-
-```
 - setup:
   - scale factor: 100 000
   - predicates = {equals}
   - commit: [3f253f0162cdd68f5a5e3426adeb88b0b2869487](https://github.com/mweisgut/hyrise/commit/3f253f0162cdd68f5a5e3426adeb88b0b2869487)
-```
-
-```
 - setup:
   - scale factor: 1 000 000
   - predicates = {equals}
   - commit: [84f66c3c78fcdc2983028b1b2f82712bb18419a2](https://github.com/mweisgut/hyrise/commit/84f66c3c78fcdc2983028b1b2f82712bb18419a2)
-```
-
-```
 - setup:
   - scale factor: 10 000
   - predicates = {}
