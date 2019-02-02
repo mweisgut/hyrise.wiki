@@ -452,6 +452,7 @@ MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_10To10_with_scan_using_refere
 - setup:
   - scale factor: 10 000
   - this is the old way of probing
+  - commit: 8e19bba76ef5b37a3cff62c3a5c76de75bc62100 
 ```
 ----------------------------------------------------------------------------------------------------------------------------------------
 Benchmark                                                                                                 Time           CPU Iterations
