@@ -447,7 +447,7 @@ MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_5To20_with_scan_using_referen
 MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_10To10_with_scan_using_reference_segments     37497244596 ns 37496211554 ns          1
 ```
 
-### Old way of checking during probing
+### Old way of checking after probing
 
 - setup:
   - scale factor: 10 000
