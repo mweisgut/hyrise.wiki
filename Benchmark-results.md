@@ -485,6 +485,9 @@ MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_10To10_with_scan_using_refere
   - predicates = {equals}
   - commit: [58b5d4d7ba4a53963878c4630db1ac4e1ea03434](https://github.com/mweisgut/hyrise/commit/58b5d4d7ba4a53963878c4630db1ac4e1ea03434)
 ```
+----------------------------------------------------------------------------------------------------------------------------------------
+Benchmark                                                                                                 Time           CPU Iterations
+----------------------------------------------------------------------------------------------------------------------------------------
 MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To5_with_scan_using_value_segments             28443203 ns   28442831 ns         25
 MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To2Point5_with_scan_using_value_segments       24825635 ns   24824652 ns         23
 MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_1To10_with_scan_using_value_segments            42030990 ns   42031069 ns         16
