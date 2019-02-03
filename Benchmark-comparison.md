@@ -1,3 +1,4 @@
+```
 Description	SPJ CPU time in ns (ts)	MPJ CPU time in ns (tm)	ts/tm
 1To5_with_scan_using_value_segments	28442831	28474538	1,001114762
 2To2Point5_with_scan_using_value_segments	24824652	26001353	1,047400503
@@ -15,3 +16,4 @@ Description	SPJ CPU time in ns (ts)	MPJ CPU time in ns (tm)	ts/tm
 2To50_with_scan_using_reference_segments	722985915	739916336	1,023417359
 5To20_with_scan_using_reference_segments	1620620996	1607274589	0,991764634
 10To10_with_scan_using_reference_segments	3377968473	3404367710	1,007815122
+```
