@@ -9,7 +9,7 @@ CPU Caches:
   L3 Unified 25600K (x32)  
   
 #### Managed Accessors, optimized probing phase for single predicate
-- setup MAP_1: 2.2.19, 21:10
+- setup MAP_1_10: 2.2.19, 21:10
   - scale factor: 10 000
   - predicates = {equals}
   - commit: [f993711eb7f90ad89dc949e1fdd340108d6615a6](https://github.com/mweisgut/hyrise/commit/f993711eb7f90ad89dc949e1fdd340108d6615a6)
@@ -50,7 +50,7 @@ MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_2To50_using_reference_segment
 MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_5To20_using_reference_segments                 148168325 ns  148166200 ns          4
 MicroBenchmarkBasicFixture/BM_Multi_Predicate_Join_10To10_using_reference_segments                300107479 ns  299642686 ns          2
 ```
-- setup MAP_2: 2.2.19, 21:05
+- setup MAP_1_100: 2.2.19, 21:05
   - scale factor: 100 000
   - predicates = {equals}
   - commit: [d0f9ba8373a34e515512f0a8fbbec40d1cc0f8d2](https://github.com/mweisgut/hyrise/commit/d0f9ba8373a34e515512f0a8fbbec40d1cc0f8d2)
