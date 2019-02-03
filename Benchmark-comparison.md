@@ -17,3 +17,7 @@ Description					SPJ CPU time in ns (ts)	MPJ CPU time in ns (tm)	ts/tm
 5To20_with_scan_using_reference_segments	1620620996		1607274589		0,991764634
 10To10_with_scan_using_reference_segments	3377968473		3404367710		1,007815122
 ```
+Average factor: 
+
+Setup for single predicate join (SPJ): OLD_1_100
+Setup for multi predicate join (MPJ): MAP_1_100
